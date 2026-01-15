@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sürpriz!</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts for a premium look -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Confetti Library -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+
+<body>
+    <div class="container">
+        <h1 class="message">Ev işleri hallolur, önemli olan gönül işleri.<br>Gel sen bu hafta da kal güzel yarim.</h1>
+
+        <div class="gif-container">
+            <!-- KULLANICI NOTU: Buradaki src kısmına kendi gif'inin linkini veya dosya yolunu yapıştır -->
+            <img id="main-gif" src="cat-cleaning.gif">
+        </div>
+
+        <div class="buttons">
+            <button id="yes-btn" class="btn yes-btn">Evet</button>
+            <button id="no-btn" class="btn no-btn">Hayır</button>
+        </div>
+
+        <div id="success-container" class="hidden">
+            <h2 class="success-message">Yaşasın! 🎉</h2>
+            <!-- KULLANICI NOTU: Buraya mutlu kedi resmi/gifi gelecek -->
+            <img src="cats-cat.gif" alt="Mutlu Kedi" class="happy-cat">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
